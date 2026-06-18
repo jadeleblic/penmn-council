@@ -1,0 +1,9 @@
+{
+  "name": "penmn-council",
+  "version": "0.2.0",
+  "description": "A council of specialized advisor agents for building Penmn — a multi-tenant SaaS email assistant (Next.js, Clerk, Supabase, Anthropic API). Each advisor is an expert in one part of the stack and gives focused, beginner-friendly guidance.",
+  "author": {
+    "name": "Jade Leblic"
+  },
+  "keywords": ["saas", "multi-tenant", "nextjs", "clerk", "supabase", "advisor", "council"]
+}
